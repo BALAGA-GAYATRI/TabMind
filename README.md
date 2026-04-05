@@ -9,7 +9,7 @@ Most people accumulate dozens of tabs with no memory of why they opened them. Ta
 ## What it looks like
 
 **New tab dashboard**
-Every time you open a new tab, TabMind scans all your open tabs, generates a one-sentence summary for each, and organizes them into groups (Articles, Documentation, Tools, Shopping, etc.). Click any card to jump straight to that tab.
+Every time you open a new tab, TabMind scans all your open tabs, generates a one-sentence summary for each, and organizes them into groups (Articles, Documentation, Tools, Shopping, etc.). **Click any card to jump straight to that tab**.
 
 **Sidebar chat**
 Click the TabMind button in the Chrome toolbar to open a chat panel on the right side of any page. Ask questions about what you're reading — TabMind reads the page content and answers based on it, without you needing to copy anything.
